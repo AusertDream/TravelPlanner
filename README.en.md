@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/deepseek-ai/deepseek-harness"><img src="https://img.shields.io/badge/DeepSeek%20Harness-Agent%20Preset-a33a2c?style=flat-square" alt="DeepSeek Harness Agent Preset"></a>
-  <a href="./package.json"><img src="https://img.shields.io/badge/DSH-%E2%89%A5%200.2.0--rc.2-5B4CF0?style=flat-square" alt="DSH ≥ 0.2.0-rc.2"></a>
+  <a href="./package.json"><img src="https://img.shields.io/badge/DSH-%E2%89%A5%200.2.1--rc.1-5B4CF0?style=flat-square" alt="DSH ≥ 0.2.1-rc.1"></a>
   <img src="https://img.shields.io/badge/Node.js-%E2%89%A5%2022-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js ≥ 22">
   <a href="https://github.com/AusertDream/TravelPlanner/actions/workflows/check.yml"><img src="https://github.com/AusertDream/TravelPlanner/actions/workflows/check.yml/badge.svg" alt="check"></a>
   <a href="https://www.bilibili.com/video/BV135HD6HE9W"><img src="https://img.shields.io/badge/bilibili-video-FB7299?style=flat-square&logo=bilibili&logoColor=white" alt="Video on Bilibili"></a>
