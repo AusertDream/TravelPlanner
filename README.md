@@ -108,7 +108,7 @@ flowchart LR
 
 ### 方式二：插件市场
 
-已经提交到 [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) 精选列表，正在审核（[#6450](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/6450)）。收录之后，就能在 [dsh-market](https://github.com/dsh-market/dsh-market) 插件市场（设置 → 插件市场）里搜「TravelPlanner」一键安装，装完同样要完全退出并重开 DSH。审核通过之前，用方式一粘贴仓库地址装，效果一样。
+已收录至 [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) 精选列表（[#6450](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/6450)）。可在 [dsh-market](https://github.com/dsh-market/dsh-market) 插件市场（设置 → 插件市场）里搜「TravelPlanner」一键安装，装完同样要完全退出并重开 DSH。
 
 ### 方式三：克隆仓库 + 安装脚本（一次装齐）
 
@@ -226,7 +226,7 @@ node scripts/install.mjs --skills-only --skills-dir ~/.claude/skills  # Claude C
 
 | | 状态 |
 |---|---|
-| DeepSeek Harness | `0.2.0-rc.2` 桌面版实测通过 |
+| DeepSeek Harness | ≥ `0.2.1-rc.1`（`0.2.2-rc.5` 实测通过） |
 | 系统 | Windows 实测；macOS / Linux 做了跨平台处理（浏览器路径、字体、进程清理），尚未完整跑过端到端 |
 | 运行环境 | Node.js ≥ 22、Python 3 + Pillow、Chrome 或 Edge |
 | 目的地 | 中国大陆为主；时间一律按北京时间 |

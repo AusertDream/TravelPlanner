@@ -78,7 +78,7 @@ Full example: [👉 open the Chengdu 3-day itinerary online](https://ausertdream
 
 ### Option 2: the plugin market
 
-It has been submitted to [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) and is under review ([#6450](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/6450)). Once it is listed, you can search for "TravelPlanner" in the [dsh-market](https://github.com/dsh-market/dsh-market) plugin market (Settings → Plugin Market) and install it in one click. Restart DSH afterwards. Until then, Option 1 installs exactly the same thing.
+Listed in [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) ([#6450](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/6450)). Search for "TravelPlanner" in the [dsh-market](https://github.com/dsh-market/dsh-market) plugin market (Settings → Plugin Market) to install it in one click, then quit and reopen DSH.
 
 ### Option 3: clone and run the installer
 
@@ -142,7 +142,7 @@ node scripts/install.mjs --skills-only --skills-dir ~/.claude/skills  # Claude C
 
 | | Status |
 |---|---|
-| DeepSeek Harness | `0.2.0-rc.2` desktop, tested |
+| DeepSeek Harness | ≥ `0.2.1-rc.1` (tested on `0.2.2-rc.5`) |
 | OS | Tested on Windows; macOS / Linux paths are handled but not tested end to end |
 | Runtime | Node.js ≥ 22, Python 3 + Pillow, Chrome or Edge |
 | Destinations | Mainland China first; all times in Beijing time |
